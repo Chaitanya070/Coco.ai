@@ -1,0 +1,19 @@
+# Personal local reports, credentials and machine state
+audit/
+*.sqlite*
+*.bak
+*.pfx
+*.crt
+*.p12
+coco-backup*.json
+memories.json
+conversation.*
+node_modules/
+.env*
+!.env.example
+data/
+public/dist/
+.test-*/
+*.pem
+*.key
+*.log

@@ -1,0 +1,17 @@
+{
+  "name": "COCO Personal Intelligence",
+  "short_name": "COCO",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "background_color": "#08090d",
+  "theme_color": "#08090d",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

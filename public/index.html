@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"
+    />
+    <title>COCO · Personal Intelligence</title>
+    <meta name="theme-color" content="#08090d" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" href="/icon.svg" />
+    <link rel="stylesheet" href="/dist/app.css" />
+    <script type="module" src="/dist/app.js"></script>
+  </head>
+  <body>
+    <div id="shell">
+      <aside id="sidebar"></aside>
+      <div id="shade"></div>
+      <main>
+        <header id="bar"></header>
+        <div id="screen"><div class="loading">Opening COCO…</div></div>
+      </main>
+      <aside id="inspector" hidden></aside>
+    </div>
+    <dialog id="modal"></dialog>
+    <div role="status" id="toast" hidden></div>
+  </body>
+</html>
